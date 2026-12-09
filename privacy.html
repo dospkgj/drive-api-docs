@@ -3,57 +3,100 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- 若使用 Google Search Console HTML 标记验证，请取消下方注释并填入 content 值 -->
+  <!-- <meta name="google-site-verification" content="你的验证码内容" /> -->
   <title>隐私权政策 - test-gj</title>
   <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f6f8fa;
+      --border: #d0d7de;
+      --text: #1f2328;
+      --muted: #57606a;
+      --link: #0969da;
+    }
+    * { box-sizing: border-box; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      max-width: 760px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+      max-width: 780px;
       margin: 48px auto;
       padding: 0 20px;
-      line-height: 1.75;
-      color: #1f2328;
+      line-height: 1.8;
+      color: var(--text);
+      background: var(--bg);
     }
-    h1 { font-size: 1.75rem; }
-    h2 { font-size: 1.2rem; margin-top: 1.6rem; }
-    .meta { color: #57606a; font-size: 0.95rem; margin-bottom: 24px; }
-    a { color: #0969da; text-decoration: none; }
+    h1 { font-size: 1.8rem; margin: 0 0 0.5rem; }
+    h2 { font-size: 1.2rem; margin: 1.75rem 0 0.6rem; }
+    p { margin: 0.7rem 0; }
+    ul { margin: 0.5rem 0; padding-left: 1.4rem; }
+    li { margin: 0.35rem 0; }
+    .meta {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 16px;
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 24px;
+    }
+    a { color: var(--link); text-decoration: none; }
     a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 44px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
   </style>
 </head>
 <body>
   <h1>隐私权政策（Privacy Policy）</h1>
   <div class="meta">
-    生效日期：2026-12-09 ｜ 应用名称：test-gj ｜ 联系邮箱：dospkgj@gmail.com
+    应用名称：<strong>test-gj</strong> ｜ 生效日期：2026-12-09 ｜ 联系邮箱：dospkgj@gmail.com
   </div>
 
-  <h2>1. 我们访问与使用的信息</h2>
+  <h2>1. 我们访问与收集的数据</h2>
   <p>
-    <strong>test-gj</strong> 是一款用于个人文件管理与自动化同步的工具应用。当您通过 Google OAuth 2.0 授权本应用后，我们仅在您授权的权限范围（Scopes）内，通过 Google Drive API 访问以下数据：
+    <strong>test-gj</strong> 是一款用于测试与执行 Google Drive 文件管理、备份和同步任务的客户端/工具应用。当您通过 Google OAuth 2.0 授权本应用后，我们仅在您所授予的权限范围（Scopes）内，通过 Google Drive API 访问以下信息：
   </p>
   <ul>
-    <li><strong>Google Drive 文件与元数据</strong>：用于读取、上传、下载及管理您指定的文件或本应用创建的文件。</li>
-    <li><strong>基础授权凭证信息</strong>：仅用于维持本地工具的授权会话状态。</li>
+    <li><strong>Google Drive 文件与元数据</strong>：根据您选择的权限范围，访问本应用创建或指定的文件内容、文件名、MIME 类型、修改时间及目录结构。</li>
+    <li><strong>会话与令牌信息</strong>：用于维持 OAuth 2.0 身份验证状态并刷新访问令牌。</li>
   </ul>
 
-  <h2>2. 信息的使用与处理方式</h2>
+  <h2>2. 数据的使用方式</h2>
   <ul>
-    <li><strong>仅用于核心工具功能</strong>：获取的数据仅用于完成您发起的文件同步、备份或管理操作，不会用于广告投放或商业分析。</li>
-    <li><strong>不出售或共享用户数据</strong>：本应用不会向任何第三方出售、出租或共享您的 Google 用户数据。</li>
-    <li><strong>不用于 AI 模型训练</strong>：本应用不会将通过 Google Workspace / Google Drive API 获取的任何用户数据用于训练通用人工智能或机器学习模型。</li>
+    <li><strong>仅用于核心工具功能</strong>：所有通过 Google Drive API 获取的数据仅用于实现您主动触发的文件读取、上传、下载、同步或 API 调试功能。</li>
+    <li><strong>无广告与商业画像</strong>：我们不会将 Google 用户数据用于广告投放、用户行为追踪或商业营销。</li>
+    <li><strong>不用于 AI / 模型训练</strong>：我们不会将通过 Google Workspace 或 Google Drive API 获取的任何用户数据用于训练通用人工智能或机器学习模型。</li>
   </ul>
 
-  <h2>3. 数据安全与存储</h2>
+  <h2>3. 数据的共享、转移与披露</h2>
   <p>
-    OAuth 访问令牌与刷新令牌仅保存在您本地运行环境的受控配置文件中。请妥善保管本地设备与凭证文件；若不再使用，您可随时删除本地令牌文件。
+    除以下情况外，我们不会向任何第三方出售、出租、交易或共享您的 Google 用户数据：
+  </p>
+  <ul>
+    <li>获得您的明确同意或由您主动配置发起的操作；</li>
+    <li>适用法律法规、司法命令或有权监管机关的强制性要求。</li>
+  </ul>
+
+  <h2>4. 数据存储与安全保护</h2>
+  <ul>
+    <li>连接 Google API 的通信均通过 HTTPS/TLS 加密传输。</li>
+    <li>OAuth 凭证与令牌存储在用户指定的运行环境中。您应妥善保管所在设备及本地配置文件的访问权限；不再使用时，可随时删除本地令牌文件。</li>
+  </ul>
+
+  <h2>5. 权限撤销与联系我们</h2>
+  <p>
+    您可随时前往 <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google 账号权限管理页面</a> 撤销 <strong>test-gj</strong> 的访问权限。
+  </p>
+  <p>
+    如对本隐私权政策或数据处理有任何疑问，请发送邮件至 <a href="mailto:dospkgj@gmail.com">dospkgj@gmail.com</a>。
   </p>
 
-  <h2>4. 撤销授权与联系方式</h2>
-  <p>
-    您可以随时访问 <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google 账号权限管理页面</a> 撤销 <strong>test-gj</strong> 的访问权限。
-  </p>
-  <p>
-    如有任何疑问，请联系：<a href="mailto:dospkgj@gmail.com">dospkgj@gmail.com</a>。
-  </p>
-  <p><a href="./index.html">← 返回应用首页</a></p>
+  <footer>
+    <a href="./index.html">← 返回应用首页</a> &nbsp;|&nbsp; <a href="./terms.html">查看服务条款</a>
+  </footer>
 </body>
 </html>
